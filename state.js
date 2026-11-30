@@ -3,7 +3,7 @@
   const configuredBase=document.documentElement.getAttribute?.('data-qimera-base')||'/';
   Q.basePath='/'+configuredBase.split('/').filter(Boolean).join('/')+(configuredBase.split('/').filter(Boolean).length?'/':'');
   Q.useHashRouter = location.protocol === 'file:' || document.documentElement.hasAttribute('data-qimera-standalone');
-  Q.isDevelopment = Q.useHashRouter || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+  Q.isDevelopment = (location.hostname === 'lannycio.github.io' && Q.basePath === '/Qimera_/') || Q.useHashRouter || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
   let stored;
   try { stored = JSON.parse(localStorage.getItem('qimera-prototype-v1') || '{}'); } catch { stored = {}; }
   if (!stored || typeof stored !== 'object' || Array.isArray(stored)) stored = {};
