@@ -1,0 +1,7 @@
+/* Solo presentación de adornos: conserva cajas, posiciones y archivos originales. */
+.ornament-filter-defs{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.mag-ornament-bow,.interview-article-page .interview-bow,.mestiza-editorial .mestiza-hero-pearls,.future-note.second img,.hero-sketch,.interview-article-page .interview-ink-star,.interviews-page .interview-ink-star,.wall-media-art>img{filter:url('#qimera-white-key');mix-blend-mode:normal}
+.hero-sketch{filter:url('#qimera-white-key') invert(1)}
+.digital-babyangel .digital-hero-visual::after,.digital-babyangel .digital-introduction-collage::after{filter:url('#qimera-white-key');mix-blend-mode:normal}
+.digital-yuichan .digital-hero-visual::after{filter:url('#qimera-white-key') drop-shadow(3px 3px var(--d-frame))}
+.mestiza-editorial .mestiza-hero-lace,.mestiza-editorial .mestiza-lace-edge{filter:url('#qimera-black-key');mix-blend-mode:normal}

@@ -1,0 +1,7 @@
+/* Sello del suscriptor: papel de fondo, marca original y texto web. */
+.qimera-subscriber-seal{position:relative;display:block;aspect-ratio:1586/992;max-width:100%;isolation:isolate;container-type:inline-size}
+.qimera-subscriber-seal .qimera-seal-paper{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.qimera-seal-copy{position:absolute;inset:0;pointer-events:none}
+.qimera-subscriber-seal .qimera-seal-approval{position:absolute;top:24%;left:28%;right:8%;display:block;color:var(--ink);font:600 clamp(.75rem,6.2cqw,1.125rem)/1.1 var(--body);text-transform:uppercase;letter-spacing:.06em;text-align:center;white-space:nowrap}
+.qimera-subscriber-seal .qimera-seal-logo{position:absolute;top:43%;left:9%;display:block;width:83%;height:auto;max-width:none}
+.qimera-subscriber-seal .qimera-seal-exclusive{position:absolute;top:79%;left:8%;right:8%;display:block;color:var(--paper);font:700 italic clamp(1.25rem,9.6cqw,1.85rem)/1 var(--display);text-transform:none;letter-spacing:-.02em;text-align:center;white-space:nowrap}

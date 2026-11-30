@@ -1,0 +1,206 @@
+/* BabyAngel, Malvidal, MiauMiau y Yui-Chan: estilos exclusivos de sus artículos. */
+.interview-article-page.digital-interview{--d-paper:#fbf5ed;--d-ink:#402d3b;--d-accent:#9b215c;--d-tint:#f4d6e3;--d-frame:#fff9ef;--d-line:#65435630;max-width:1360px;margin-inline:auto;padding:22px clamp(20px,4vw,62px) 0;background:var(--d-paper);color:var(--d-ink);overflow:clip}
+.digital-interview.digital-babyangel{--d-paper:#fff6f1;--d-ink:#503249;--d-accent:#98315c;--d-tint:#f7d5e4;--d-frame:#fffaf0;--d-line:#98647a35;background-image:radial-gradient(#b96e8a10 .8px,transparent 1px);background-size:5px 5px}
+.digital-interview.digital-malvidal{--d-paper:#f9f6ee;--d-ink:#202d50;--d-accent:#a51e53;--d-tint:#e0e5f2;--d-frame:#f3b1cd;--d-line:#202d5035}
+.digital-interview.digital-miaumiau{--d-paper:#201e3b;--d-ink:#fff9ef;--d-accent:#c5d9ff;--d-tint:#353050;--d-frame:#d6c8e8;--d-line:#d6c8e845;background-image:linear-gradient(#aca0e01a 1px,transparent 1px),linear-gradient(90deg,#aca0e01a 1px,transparent 1px);background-size:64px 64px}
+.digital-interview.digital-yuichan{--d-paper:#fcf5f3;--d-ink:#3e2543;--d-accent:#7d2486;--d-tint:#eed9ef;--d-frame:#d7b7e5;--d-line:#7d248635}
+.digital-interview .digital-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding:24px 0 42px;position:relative}
+.digital-interview .digital-hero-copy{position:relative;z-index:2;padding:18px 0}
+.digital-interview .digital-paper-label{display:inline-block;width:fit-content;max-width:100%;background:var(--d-tint);color:var(--d-ink);padding:7px 15px;font:bold italic 1.35rem/1.2 var(--display);transform:rotate(-3deg);clip-path:polygon(1% 7%,97% 0,100% 33%,97% 68%,99% 94%,3% 100%,0 67%)}
+.digital-interview .digital-hero-copy>.interview-eyebrow{margin-bottom:23px}
+.digital-interview .digital-hero h1{position:relative;margin:24px -10px 24px 0;color:var(--d-ink);font:bold italic clamp(3.8rem,7.3vw,7.3rem)/.87 var(--display);letter-spacing:-.06em;overflow-wrap:normal}
+.digital-interview .digital-hero h1::after{content:"";display:block;width:65%;height:4px;background:var(--d-accent);transform:rotate(-5deg);margin:17px 0 0 8%}
+.digital-interview .digital-deck{font:italic clamp(1.5rem,2.5vw,2.15rem)/1.2 var(--display);max-width:25ch;margin:25px 0;color:var(--d-accent)}
+.digital-interview .digital-subtitle{font:500 1.2rem/1.35 var(--body);max-width:28ch;margin-bottom:20px}
+.digital-interview .digital-handle{font:500 1.125rem/1.3 var(--body)}
+.digital-interview .digital-hero-visual{position:relative;isolation:isolate;padding:16px 22px 22px 0}
+.digital-interview .digital-hero-visual::before{content:"";position:absolute;z-index:-1;inset:4% 0 0 4%;background:var(--d-tint);transform:rotate(-5deg);clip-path:polygon(0 6%,90% 0,100% 12%,96% 35%,100% 80%,87% 100%,0 94%,4% 59%)}
+.digital-interview .digital-photo{margin:0;min-width:0;position:relative}
+.digital-interview .digital-photo img{display:block;width:100%;height:100%;object-fit:cover;image-orientation:from-image}
+.digital-interview .digital-hero-photo{height:clamp(390px,45vw,565px);max-height:calc(100svh - 235px);border:9px solid var(--d-frame);border-bottom-width:28px;box-shadow:5px 7px 0 #21212126;transform:rotate(3deg);overflow:hidden}
+.digital-interview .digital-hero-photo img{object-position:center 22%}
+.digital-interview .digital-ornaments{position:absolute;inset:0;pointer-events:none;z-index:3}
+.digital-interview .digital-star-one{position:absolute;right:-8px;bottom:3%;width:80px;color:var(--d-accent);filter:drop-shadow(3px 3px var(--d-frame));transform:rotate(13deg)}
+.digital-interview .digital-star-two{position:absolute;left:-20px;top:4%;width:70px;mix-blend-mode:multiply;transform:rotate(-15deg)}
+.digital-interview .digital-tape{position:absolute;right:4%;top:0;width:120px;height:22px;background-size:22px 22px;transform:rotate(-10deg)}
+.digital-interview .digital-heart{position:absolute;left:4%;bottom:0;color:var(--d-accent);filter:drop-shadow(3px 3px var(--d-frame));transform:rotate(-12deg)}
+.digital-interview .digital-heart svg{width:44px;height:44px;fill:var(--d-tint)}
+.digital-interview .digital-reading{font:400 1.3125rem/1.6 var(--body)}
+.digital-interview .digital-reading p{margin:0 0 1em}
+.digital-interview .digital-reading h2{font:bold italic clamp(2rem,3.6vw,3rem)/1.06 var(--display);letter-spacing:-.035em;margin:18px 0 26px;color:var(--d-ink)}
+.digital-interview .digital-introduction{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,65px);align-items:center;padding:50px 0 62px;border-bottom:1px solid var(--d-line)}
+.digital-interview .digital-introduction-copy{position:relative;min-width:0}
+.digital-interview .digital-introduction-collage{position:relative;height:390px;isolation:isolate;background:var(--d-tint)}
+.digital-interview .digital-polaroid{background:var(--d-frame);border:9px solid var(--d-frame);border-bottom-width:30px;box-shadow:4px 5px 0 #21212124;overflow:hidden}
+.digital-interview .digital-intro-one{position:absolute;left:0;top:-5px;width:55%;height:330px;transform:rotate(-6deg)}
+.digital-interview .digital-intro-two{position:absolute;right:0;bottom:0;width:55%;height:310px;transform:rotate(7deg)}
+.digital-interview .digital-intro-one img,.digital-interview .digital-intro-two img{object-position:center 24%}
+.digital-interview .digital-introduction-collage .digital-star-one{width:55px;bottom:-10px;right:-15px}
+.digital-interview .digital-introduction-collage .digital-star-two{width:45px;top:auto;bottom:0}
+.digital-interview .digital-introduction-collage .digital-heart{display:none}
+.digital-interview .digital-chapter{display:flow-root;position:relative;padding:48px 0 36px;border-bottom:1px solid var(--d-line)}
+.digital-interview .digital-chapter-head{max-width:850px}
+.digital-interview .digital-chapter-photo{float:right;width:42%;height:510px;margin:5px 0 25px 38px;border:9px solid var(--d-frame);border-bottom-width:27px;box-shadow:4px 5px 0 #21212120;transform:rotate(3deg);overflow:hidden}
+.digital-interview .digital-chapter-photo img{object-position:center 26%}
+.digital-interview .digital-photo-pair{display:grid;grid-template-rows:repeat(2,minmax(0,1fr));gap:10px;background:var(--d-frame)}
+.digital-interview .digital-photo-pair>.digital-photo{min-height:0;overflow:hidden}
+.digital-interview .digital-chapter-reverse .digital-chapter-photo{float:left;margin:5px 38px 25px 0;transform:rotate(-3deg)}
+.digital-interview .digital-chapter-text{max-width:850px;margin-inline:auto}
+.digital-interview .digital-question{margin:0 0 33px;min-width:0}
+.digital-interview .digital-question:last-child{margin-bottom:0}
+.digital-interview .digital-question h3{font:bold italic clamp(1.5rem,2.2vw,1.9rem)/1.22 var(--display);letter-spacing:-.02em;color:var(--d-accent);margin:0 0 17px}
+.digital-interview .digital-answer p{max-width:76ch;overflow-wrap:break-word}
+.digital-interview .digital-speaker{font:italic 1.55rem/1 var(--display);margin-right:12px;color:var(--d-accent)}
+.digital-interview .digital-quote-band{position:relative;margin:26px -20px;padding:38px 7%;background:var(--d-tint);clip-path:polygon(0 5%,20% 0,44% 4%,70% 0,100% 3%,99% 48%,100% 97%,67% 100%,42% 97%,18% 100%,0 97%,1% 50%)}
+.digital-interview .digital-pullquote{margin:0;position:relative}
+.digital-interview .digital-pullquote blockquote{margin:0}
+.digital-interview .digital-pullquote blockquote p{font:bold italic clamp(1.8rem,3.1vw,2.65rem)/1.16 var(--display);letter-spacing:-.025em;margin:0;max-width:36ch}
+.digital-interview .digital-pullquote figcaption{font:500 1rem/1.35 var(--body);margin-top:19px}
+.digital-interview .digital-quote-star{position:absolute;right:15px;bottom:15px;width:44px;color:var(--d-accent)}
+.digital-interview .digital-visual-bridge{position:relative;max-width:950px;margin:40px auto 30px;padding:16px 22px 24px;background:var(--d-tint)}
+.digital-interview .digital-wide-photo{height:395px;border:8px solid var(--d-frame);transform:rotate(-2deg);overflow:hidden}
+.digital-interview .digital-wide-photo img{object-fit:contain;object-position:center;background:var(--d-frame)}
+.digital-interview .digital-visual-bridge .digital-star-two{top:0;left:-12px}
+.digital-interview .digital-ending{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:35px 42px;padding:48px 0 26px}
+.digital-interview .digital-ending-visual{position:relative;padding:12px;background:var(--d-tint)}
+.digital-interview .digital-ending-photo{height:470px;border:7px solid var(--d-frame);transform:rotate(2deg);overflow:hidden}
+.digital-interview .digital-ending-photo img{object-position:center 48%}
+.digital-interview .digital-ending-visual .digital-star-two{top:-14px;left:-20px;width:53px}
+.digital-interview .digital-ending-visual .digital-tape{display:none}
+.digital-interview .digital-ending-copy{padding:18px 0 24px;min-width:0}
+.digital-interview .digital-ending .digital-pullquote blockquote p{font-size:clamp(1.8rem,2.8vw,2.5rem)}
+.digital-interview .digital-signature{display:block;width:fit-content;max-width:100%;font:bold italic clamp(2rem,3.7vw,3rem)/1.05 var(--display);letter-spacing:-.035em;transform:rotate(-5deg);margin:28px 0 16px;border-bottom:3px solid var(--d-accent)}
+.digital-interview .digital-ending-foot{grid-column:1/-1;border-top:1px solid var(--d-line);padding-top:20px;display:flex;gap:20px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+.digital-interview .digital-ending-foot .interview-credits{min-width:220px;max-width:100%}
+.digital-interview .digital-original-voice{margin:0}
+
+/* BabyAngel: rosa, celeste, lazos y papel. */
+.digital-babyangel .digital-hero-visual::before{background-color:#c5e2f2;background-image:radial-gradient(#fff9ef 2px,transparent 2.2px);background-size:14px 14px;transform:rotate(-6deg)}
+.digital-babyangel .digital-hero-visual::after,.digital-babyangel .digital-introduction-collage::after{content:"";position:absolute;z-index:4;width:145px;height:95px;right:-8px;top:-8px;background:url('assets/entrevistas/lazo-rosa.jpg') center/contain no-repeat;mix-blend-mode:multiply;transform:rotate(12deg);pointer-events:none}
+.digital-babyangel .digital-introduction-collage{background:#c4def0}
+.digital-babyangel .digital-quote-band{background:#d5e9f3;color:#3e3756}
+.digital-babyangel .digital-hero h1{color:#8e355d}
+.digital-babyangel .digital-star-one{color:#b95683}
+
+/* Malvidal: azul, tartán, costuras y contraste rosa. */
+.digital-malvidal .digital-hero-visual::before{background-color:#253361;background-image:repeating-linear-gradient(0deg,transparent 0 21px,#af324e 21px 26px,transparent 26px 32px,#dce3f0 32px 34px,transparent 34px 68px),repeating-linear-gradient(90deg,transparent 0 23px,#af324e 23px 28px,transparent 28px 34px,#dce3f0 34px 36px,transparent 36px 70px);clip-path:none;transform:rotate(-5deg)}
+.digital-malvidal .digital-paper-label{background:#f3b3cd}
+.digital-malvidal .digital-introduction-collage{background-color:#26345b;background-image:repeating-linear-gradient(90deg,transparent 0 20px,#8398c245 20px 23px,transparent 23px 45px)}
+.digital-malvidal .digital-quote-band{background:#27375f;color:#fff7ed}
+.digital-malvidal .digital-quote-star{color:#f4adca}
+.digital-malvidal .digital-chapter-photo{border-style:dashed;border-color:#f1b0cc}
+.digital-malvidal .digital-hero h1{font-style:normal;letter-spacing:-.06em}
+.digital-malvidal .digital-hero-visual .digital-tape{width:150px}
+.digital-malvidal .digital-star-one{color:#b43c64}
+
+/* MiauMiau: una historia en primera persona, con su sesión original. */
+.digital-miaumiau .digital-hero h1{font-family:var(--body);font-style:normal;font-weight:800;letter-spacing:-.045em;text-transform:uppercase;font-size:clamp(3.6rem,7.7vw,7rem)}
+.digital-miaumiau .digital-deck{font-size:clamp(1.45rem,2vw,1.9rem);color:#d7c1f1;max-width:29ch}
+.digital-miaumiau .digital-hero-visual::before{background:linear-gradient(140deg,#ad94cd,#586bb2 43%,#c6afd9 44%,#342c63 70%);clip-path:polygon(2% 2%,93% 0,100% 16%,96% 65%,100% 99%,9% 95%,0 76%)}
+.digital-miaumiau .digital-star-two{mix-blend-mode:screen;filter:invert(1)}
+.digital-miaumiau .digital-star-one{color:#b9c6f2;filter:drop-shadow(3px 3px #7a4c9a)}
+.digital-miaumiau .digital-introduction{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center}
+.digital-miaumiau .digital-introduction-copy{padding:28px;background:#e7dff1;color:#2a2546;box-shadow:6px 6px 0 #8a73b8;clip-path:polygon(1% 0,97% 1%,100% 20%,98% 51%,100% 99%,4% 100%,0 75%)}
+.digital-miaumiau .digital-introduction-copy h2{color:#3b2b63}
+.digital-miaumiau .digital-introduction-copy .digital-paper-label{background:#beb3dd;color:#302b50}
+.digital-miaumiau .digital-original-voice{font-size:1.25rem;line-height:1.6}
+.digital-miaumiau .digital-profile-visual{position:relative;padding:42px 0}
+.digital-miaumiau .digital-profile-mosaic{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);grid-template-rows:265px 265px;gap:17px;margin:0 12px 35px}
+.digital-miaumiau .digital-profile-mosaic .digital-photo{border:8px solid #d6c5e8;overflow:hidden}
+.digital-miaumiau .digital-profile-main{grid-row:1/3;transform:rotate(-3deg)}
+.digital-miaumiau .digital-profile-main img{object-position:center 22%}
+.digital-miaumiau .digital-profile-detail{transform:rotate(4deg)}
+.digital-miaumiau .digital-profile-side{transform:rotate(2deg)}
+.digital-miaumiau .digital-profile-quote{max-width:850px;margin:40px auto 0;padding:28px;border-top:1px solid var(--d-line);border-bottom:1px solid var(--d-line);color:#d6c0ed}
+.digital-miaumiau .digital-profile-window{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:38px;align-items:center;padding:38px 0}
+.digital-miaumiau .digital-profile-wide{height:330px;border:8px solid #d6c5e8;transform:rotate(-2deg);overflow:hidden}
+.digital-miaumiau .digital-profile-wide img{object-position:center 25%}
+.digital-miaumiau .digital-profile-window .digital-pullquote blockquote p{font-size:clamp(1.7rem,2.6vw,2.3rem)}
+.digital-miaumiau .digital-ending-copy{color:#e4ccf4}
+
+/* Yui-Chan: ciruela, cuadros rojos y lazos. */
+.digital-yuichan .digital-hero-visual::before{background-color:#963c51;background-image:repeating-linear-gradient(30deg,transparent 0 28px,#f9efd770 28px 34px,transparent 34px 46px,#ebc19b60 46px 49px,transparent 49px 81px),repeating-linear-gradient(120deg,transparent 0 28px,#511d4a60 28px 48px,transparent 48px 82px);clip-path:none}
+.digital-yuichan .digital-hero-visual::after{content:"";position:absolute;right:-5px;top:0;width:120px;height:110px;background:url('assets/lazo-original.webp') center/contain no-repeat;transform:rotate(18deg);filter:drop-shadow(3px 3px var(--d-frame));z-index:4;pointer-events:none}
+.digital-yuichan .digital-hero h1{font-size:clamp(3.8rem,7.2vw,6.8rem)}
+.digital-yuichan .digital-introduction-collage{background:#803f83}
+.digital-yuichan .digital-quote-band{background:#55285d;color:#fff5ee}
+.digital-yuichan .digital-quote-star{color:#d6b4ed}
+.digital-yuichan .digital-chapter-photo{border-color:#d6b4e1}
+.digital-yuichan .digital-star-one{color:#ae72be}
+
+@media(max-width:1000px){
+ .digital-interview .digital-hero{gap:24px}
+ .digital-interview .digital-hero h1{font-size:clamp(3.4rem,7vw,5.3rem)}
+ .digital-interview .digital-hero-photo{height:460px;max-height:calc(100svh - 225px)}
+ .digital-interview .digital-introduction{gap:30px;padding-block:38px}
+ .digital-interview .digital-introduction-collage{height:330px}
+ .digital-interview .digital-intro-one{height:285px}.digital-interview .digital-intro-two{height:265px}
+ .digital-interview .digital-reading{font-size:1.25rem}
+ .digital-interview .digital-chapter-photo{height:440px;width:43%;margin-left:25px}
+ .digital-interview .digital-chapter-reverse .digital-chapter-photo{margin-right:25px}
+ .digital-interview .digital-ending{gap:30px}
+ .digital-interview .digital-ending-photo{height:400px}
+ .digital-miaumiau .digital-profile-mosaic{grid-template-rows:220px 220px}
+}
+@media(max-width:760px){
+ .digital-interview .digital-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+ .digital-interview .digital-hero h1{font-size:clamp(3rem,7vw,4.5rem)}
+ .digital-interview .digital-deck{font-size:1.5rem}
+ .digital-interview .digital-hero-photo{height:380px}
+ .digital-interview .digital-star-one{width:60px;right:-4px}
+ .digital-interview .digital-star-two{width:50px;left:-12px}
+ .digital-interview .digital-introduction,.digital-miaumiau .digital-introduction{grid-template-columns:minmax(0,1fr)}
+ .digital-interview .digital-introduction-collage{width:100%;max-width:440px;height:350px;justify-self:center}
+ .digital-interview .digital-chapter{padding-block:34px}
+ .digital-interview .digital-chapter-photo,.digital-interview .digital-chapter-reverse .digital-chapter-photo{float:none;width:min(85%,360px);height:425px;margin:28px auto 38px;transform:rotate(2deg)}
+ .digital-interview .digital-chapter-reverse .digital-chapter-photo{transform:rotate(-2deg)}
+ .digital-interview .digital-chapter-text{max-width:100%}
+ .digital-interview .digital-answer p{max-width:100%}
+ .digital-interview .digital-visual-bridge{padding:12px 15px 20px;margin-block:30px}
+ .digital-interview .digital-wide-photo{height:340px}
+ .digital-interview .digital-ending{grid-template-columns:minmax(0,1fr);padding-top:35px}
+ .digital-interview .digital-ending-visual{max-width:440px;width:90%;justify-self:center}
+ .digital-interview .digital-ending-photo{height:390px}
+ .digital-interview .digital-ending-copy{max-width:650px;margin-inline:auto;padding:10px 5px 20px}
+ .digital-interview .digital-pullquote blockquote p{max-width:100%}
+ .digital-miaumiau .digital-profile-window{grid-template-columns:minmax(0,1fr)}
+ .digital-miaumiau .digital-profile-window .digital-pullquote{padding:10px 12px}
+ .digital-miaumiau .digital-profile-wide{max-width:530px;width:100%;justify-self:center}
+}
+@media(max-width:520px){
+ .interview-article-page.digital-interview{padding:18px 20px 0}
+ .digital-interview .digital-hero{grid-template-columns:minmax(0,1fr);gap:14px;padding:14px 0 30px}
+ .digital-interview .digital-hero-copy{padding:8px 0}
+ .digital-interview .digital-hero-copy>.interview-eyebrow{margin-bottom:17px}
+ .digital-interview .digital-hero h1{font-size:clamp(3.1rem,14vw,4.4rem);margin-top:22px;letter-spacing:-.055em;overflow-wrap:anywhere}
+ .digital-interview .digital-deck{font-size:1.55rem;max-width:28ch;margin-block:20px}
+ .digital-interview .digital-hero-visual{width:100%;max-width:355px;justify-self:center;padding-inline:12px}
+ .digital-interview .digital-hero-photo{height:355px;max-height:none}
+ .digital-interview .digital-hero-photo img{object-position:center 25%}
+ .digital-interview .digital-paper-label{font-size:1.2rem}
+ .digital-interview .digital-star-one{width:56px}
+ .digital-interview .digital-reading{font-size:1.1875rem;line-height:1.6}
+ .digital-interview .digital-reading h2{font-size:2.1rem}
+ .digital-interview .digital-introduction{padding:30px 0 36px}
+ .digital-interview .digital-introduction-collage{max-width:345px;height:305px}
+ .digital-interview .digital-intro-one{height:255px}.digital-interview .digital-intro-two{height:235px}
+ .digital-interview .digital-chapter-photo,.digital-interview .digital-chapter-reverse .digital-chapter-photo{height:390px;width:92%;margin-bottom:33px}
+ .digital-interview .digital-question h3{font-size:1.5rem}
+ .digital-interview .digital-speaker{font-size:1.35rem}
+ .digital-interview .digital-quote-band{padding:29px 24px 38px;margin-inline:-12px}
+ .digital-interview .digital-pullquote blockquote p,.digital-interview .digital-ending .digital-pullquote blockquote p{font-size:1.9rem}
+ .digital-interview .digital-quote-star{width:32px;right:8px;bottom:7px}
+ .digital-interview .digital-wide-photo{height:290px}
+ .digital-interview .digital-ending-visual{width:95%}
+ .digital-interview .digital-ending-photo{height:355px}
+ .digital-interview .digital-ending-foot{gap:12px}
+ .digital-babyangel .digital-hero-visual::after,.digital-babyangel .digital-introduction-collage::after{width:110px;height:75px;right:-5px}
+ .digital-yuichan .digital-hero-visual::after{width:95px;height:85px;top:0;right:-7px}
+ .digital-miaumiau .digital-introduction-copy{padding:23px}
+ .digital-miaumiau .digital-original-voice{font-size:1.1875rem}
+ .digital-miaumiau .digital-profile-mosaic{grid-template-rows:160px 160px;gap:10px;margin-inline:0}
+ .digital-miaumiau .digital-profile-mosaic .digital-photo{border-width:5px}
+ .digital-miaumiau .digital-profile-quote{padding:25px 12px}
+ .digital-miaumiau .digital-profile-wide{height:300px}
+}
+

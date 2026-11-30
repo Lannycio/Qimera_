@@ -1,0 +1,352 @@
+/* La Revista: escala editorial y navegación. Todos los ajustes se limitan a esta sección. */
+.mag-section-nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:14px clamp(18px,2vw,36px) 6px;max-width:1440px;margin-inline:auto}
+.mag-section-nav>span{font-size:1rem;font-weight:700;margin-right:8px}
+.mag-section-nav>a,.mag-section-nav>button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 15px;border:1.5px solid var(--ink);border-radius:22px;background:var(--cream);color:var(--ink);font:600 1rem/1.15 var(--body);text-decoration:none;box-shadow:none;cursor:pointer}
+.mag-section-nav>.mag-nav-read{background:var(--rose)}
+.mag-section-nav>a:hover,.mag-section-nav>button:hover{background:var(--yellow)}
+.mag-section-nav>a:focus-visible,.mag-section-nav>button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.revista-subpage .mag-section-nav{padding:0 0 18px}
+body:has(.revista-page) #main-content{max-width:none}
+.revista-page .magazine-stage{width:100%;max-width:1600px;margin-inline:auto;grid-template-columns:minmax(0,1fr) minmax(260px,1.2fr) minmax(0,1fr);grid-template-areas:'heading cover intro';justify-content:center;gap:36px;align-items:center;min-height:0;padding:38px 36px 56px}
+.revista-page .mag-title-side{grid-area:heading;display:block;align-self:center;padding:0}
+.revista-page .mag-edition{font-size:1.5rem}
+.revista-subpage .mag-edition{font-size:1.125rem}
+.mag-title-lockup{position:relative;display:flow-root;width:fit-content;max-width:100%;isolation:isolate}
+.revista-page .mag-title-side h1{display:block;width:fit-content;max-width:100%;font-size:clamp(4.2rem,6.1vw,7rem);line-height:.83;margin:22px 0 30px;white-space:normal;transform:rotate(-7deg)}
+.revista-page .mag-title-side h1 br{display:initial}
+.revista-page .mag-title-side h1 span{padding-left:.15em;margin-right:0}
+.revista-page .mag-title-side>.mag-cutout{font-size:clamp(1.25rem,1.7vw,1.65rem);line-height:1.2;max-width:100%;padding:7px 12px;margin:0;transform:rotate(-2deg)}
+.revista-page .mag-title-side>.mag-cutout br{display:initial}
+.revista-page .mag-title-star{width:clamp(72px,6.5vw,106px);left:auto;right:-6px;top:-16px;z-index:4;transform:rotate(12deg);filter:drop-shadow(3px 3px 0 var(--cream));pointer-events:none}
+.mag-side-portrait{position:relative;width:clamp(230px,20vw,305px);max-width:100%;margin:30px 0 0 2px;transform:rotate(-6deg)}
+.revista-page .mag-side-photo{display:block;position:relative;left:auto;bottom:auto;width:100%;height:clamp(185px,15vw,235px);margin:0;transform:none;object-position:center 53%;filter:grayscale(1) contrast(1.1);mix-blend-mode:normal}
+.revista-page .mag-photo-tape{position:absolute;width:100px;height:21px;left:-12px;right:auto;top:-5px;bottom:auto;transform:rotate(-11deg);background-size:21px 21px}
+.mag-photo-heart{position:absolute;right:-12px;bottom:-14px;color:var(--pink);filter:drop-shadow(3px 3px 0 var(--cream));transform:rotate(15deg)}
+.mag-photo-heart svg{width:46px;height:46px;fill:var(--rose)}
+.revista-page .mag-cover-area{grid-area:cover;justify-self:center;width:100%;max-width:100%;padding:8px 0;text-align:center}
+.revista-page .mag-cover-stack{width:clamp(260px,27vw,400px);max-width:min(100%,calc((100svh - 300px)*.706));margin:0 auto 18px}
+.revista-page .mag-cover-button img,.revista-page .mag-back-sheet{border-width:4px}
+.revista-page .mag-cover-star{width:86px;right:-21px}
+.revista-page .magazine-stage .mag-read-button{min-width:230px;min-height:50px;font-size:1.7rem;padding:10px 25px;box-shadow:0 0 0 3px var(--cream),4px 5px 0 var(--ink)}
+.revista-page .mag-intro-side{grid-area:intro;display:block;align-self:center;padding:0 0 24px;text-align:left}
+.revista-page .magazine-eye{display:block;position:relative;top:auto;right:auto;width:clamp(260px,24vw,345px);max-width:100%;height:auto;margin:-14px 0 -9px;object-fit:contain;transform:rotate(6deg)}
+.mag-intro-ornament{position:relative;width:min(100%,270px);height:150px;margin:0 0 19px;isolation:isolate;pointer-events:none}
+.mag-ornament-stamp{position:absolute;top:12px;left:16px;width:98px;height:116px;padding:12px;background:var(--cream);border:2px dashed var(--pink);box-shadow:3px 4px 0 var(--pink);transform:rotate(-10deg)}
+.mag-ornament-stamp img{width:100%;height:100%;object-fit:contain}
+.mag-ornament-bow{position:absolute;right:7px;top:27px;width:132px;height:88px;object-fit:contain;mix-blend-mode:multiply;transform:rotate(12deg);z-index:2}
+.revista-page .mag-intro-ornament .mag-ornament-tape{position:absolute;top:7px;right:2px;bottom:auto;width:97px;height:19px;background-size:19px 19px;transform:rotate(12deg);z-index:-1}
+.mag-ornament-sparkles{position:absolute;--doodle-fill:var(--yellow);width:48px;height:48px;right:42px;bottom:0;transform:rotate(-5deg)}
+.revista-page .mag-intro-side h2{position:relative;z-index:1;font-size:clamp(2rem,2.8vw,3rem);line-height:1.05;margin:0 0 18px;padding:9px 11px}
+.revista-page .mag-intro-side h2 br{display:initial}
+.revista-page .mag-intro-side p{font-size:1.375rem;line-height:1.4;max-width:32ch}
+.revista-page .mag-intro-side .checker-tape{width:clamp(170px,20vw,285px);height:24px;bottom:-34px;right:0;background-size:24px 24px}
+.revista-page .mag-intro-star{width:66px;right:5px;bottom:-5px}
+.revista-page .magazine-content{width:100%;max-width:1280px;margin-inline:auto;padding:0 clamp(18px,2vw,36px) 30px}
+.revista-page .mag-preview{display:grid;grid-template-columns:minmax(0,1fr) 210px;align-items:center;border-radius:18px}
+.revista-page .mag-preview>.mag-panel-bar{grid-column:1/-1}
+.revista-page .mag-panel-bar{padding:9px 14px;gap:10px;flex-wrap:wrap}
+.revista-page .mag-panel-bar h2{font-size:1.35rem;line-height:1.15;gap:8px;min-width:0}
+.revista-page .mag-panel-bar h2 svg{width:23px;height:23px}
+.revista-page .mag-panel-bar .mag-paper-tag{font-size:.9375rem;padding:4px 9px}
+.revista-page .mag-preview-track{display:grid;grid-template-columns:repeat(6,minmax(0,116px));justify-content:center;gap:10px;padding:14px 20px;overflow:visible}
+.revista-page .mag-mini-page{width:100%;min-width:0;max-width:116px;aspect-ratio:595/842}
+.revista-page .mini-lock{gap:7px;padding:9px 2px}
+.revista-page .mini-lock svg{width:20px;height:20px}
+.revista-page .mini-lock b{font-size:1rem;line-height:1.15}
+.revista-page .mag-preview-foot{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding:14px 16px 14px 2px}
+.revista-page .mag-preview-foot p{font-size:1.0625rem;line-height:1.35}
+.revista-page .pill-button,.revista-subpage .pill-button{min-height:42px;max-width:100%;font-size:1rem;line-height:1.2;padding:8px 17px;white-space:normal}
+.revista-page .mag-features{gap:18px;margin:20px 0}
+.revista-page .mag-feature{display:grid;grid-template-columns:125px minmax(0,1fr);gap:18px;align-items:center;min-height:0;padding:20px;border-radius:18px}
+.revista-page .mag-feature>div{grid-column:2;grid-row:1;width:auto;min-width:0}
+.revista-page .mag-feature h2{font-size:clamp(1.65rem,2.4vw,2.2rem);padding:6px 10px;margin:0 0 10px;max-width:100%}
+.revista-page .mag-feature p{font-size:1.125rem;line-height:1.3;max-width:31ch;margin-bottom:13px}
+.revista-page .mag-feature img{position:relative;grid-column:1;grid-row:1;right:auto;bottom:auto;width:100%;height:145px;border:5px solid var(--cream);transform:rotate(-5deg);align-self:center}
+.revista-page .mag-feature-backstage img{height:115px;transform:rotate(-6deg)}
+.revista-page .mag-feature-star{width:48px;right:3px;top:3px}
+.revista-page .mag-brand-list{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;padding:20px}
+.revista-page .mag-brand-list a{font-size:clamp(1.1rem,1.6vw,1.4rem);padding:9px 10px;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;min-width:0}
+.revista-page .mag-brand-list a strong{font:inherit}
+.revista-page .mag-brand-list a span{font:500 1rem/1.2 var(--body)}
+.mag-credit-team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;padding:0 20px 20px;list-style:none;margin:0}
+.mag-credit-team li{padding:11px 12px;background:#f4adca35;border:1px solid #21212120;border-radius:7px;display:flex;flex-direction:column;gap:4px}
+.mag-credit-team strong{font-size:1.125rem;line-height:1.2}
+.mag-credit-team span{font-size:1rem;line-height:1.25}
+.revista-page .mag-archive{grid-template-columns:max-content minmax(0,1fr);align-items:stretch;gap:32px;padding:34px 4px;scroll-margin-top:20px}
+.mag-archive-current-group{--archive-cover-width:180px;display:grid;grid-template-columns:minmax(0,max-content) var(--archive-cover-width);grid-template-rows:calc(var(--archive-cover-width)*842/595) auto;align-items:center;justify-content:start;gap:0 26px}
+.mag-archive-copy{grid-column:1;grid-row:1;align-self:center;max-width:330px}
+.mag-archive-current-group>.archive-current{grid-column:2;grid-row:1/3;align-self:start}
+.revista-page .mag-archive h2{font-size:2.1rem;max-width:100%;padding:9px 12px;margin-bottom:14px}
+.revista-page .mag-archive p{font-size:1.125rem;line-height:1.35}
+.revista-page .archive-current{gap:0;width:100%;min-width:0}
+.revista-page .archive-caption{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;padding:10px 12px 13px}
+.revista-page .archive-current strong{font-size:1.1rem;line-height:1.15;max-width:100%}
+.revista-page .archive-current .archive-caption>span{font-size:1rem;line-height:1.2;padding:0}
+.revista-page .archive-next{display:flex;flex-direction:column;align-items:center;justify-content:center;align-self:stretch;height:100%;padding:26px 24px}
+.revista-page .archive-next .sticker-star{width:42px;margin-bottom:12px}
+.revista-page .archive-next strong{font-size:1.4rem}
+.revista-page .mag-join{display:block;width:100%;position:relative;isolation:isolate;overflow:hidden;padding:0;background:var(--ink)}
+.mag-join-inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;max-width:1200px;margin-inline:auto;padding:42px 70px;gap:48px}
+.revista-page .mag-join h2{font-size:clamp(2.2rem,3.8vw,3.4rem);line-height:1.05;margin:0}
+.revista-page .mag-join p{font-size:1.25rem;line-height:1.4;max-width:36ch;margin-bottom:17px}
+.mag-join-ornaments{position:absolute;inset:0;z-index:0;pointer-events:none}
+.mag-join-eye{position:absolute;left:16px;top:28px;width:90px;height:auto;transform:rotate(-14deg)}
+.mag-join-sparkles{position:absolute;--doodle-fill:var(--yellow);left:15px;top:23px;width:66px;height:66px;color:var(--cream);transform:rotate(-12deg)}
+.mag-join-star{position:absolute;right:28px;top:18px;width:58px;color:var(--yellow);transform:rotate(10deg)}
+.mag-join-star-small{top:auto;right:13%;bottom:21px;width:32px;color:var(--pink)}
+.mag-join-heart{position:absolute;left:7%;bottom:24px;color:var(--rose);transform:rotate(-13deg)}
+.mag-join-heart svg{width:42px;height:42px}
+.mag-join-tape{position:absolute;right:18px;bottom:26px;width:130px;height:20px;transform:rotate(-10deg)}
+.revista-page .magazine-stage.is-reading{display:block;min-height:0;padding:16px 20px}
+.revista-page .reader-top{padding:8px 12px}
+.revista-page .reader-top strong{font-size:1.125rem}
+.revista-page .reader-top strong span{font-size:1rem}
+.revista-page .reader-viewport{padding:12px}
+.revista-page .reader-controls{gap:9px;padding:9px}
+.revista-page .reader-pagination,.revista-page .reader-tools{gap:8px}
+.revista-page .reader-hint{padding-bottom:8px}
+.revista-page .reader-book{isolation:isolate;transform-style:flat;perspective:none}
+.revista-page .reader-viewport.is-turning{overflow:hidden}
+.revista-page .reader-leaf.is-blank{visibility:hidden}
+.revista-page .reader-book.is-turning .reader-corner{pointer-events:none;background:transparent}
+.revista-page .reader-turn-sheet{position:absolute;inset:auto;display:block;overflow:visible;transform:none;box-shadow:none;background:none;animation:none;pointer-events:none;z-index:8}
+.reader-turn-shadow{position:absolute;top:0;height:100%;z-index:3;background:linear-gradient(var(--shadow-direction),#212121a0,transparent 65%);pointer-events:none}
+body:has(.reader-shell:not([hidden])) .playlist-trigger,body:has(.reader-shell:not([hidden])) .test-mode{bottom:110px}
+.revista-page .mag-access{padding:16px}
+.revista-page .mag-lock{padding:8px;margin-bottom:10px}
+.revista-page .mag-access h3{font-size:clamp(1.4rem,2.2vw,1.9rem);margin-bottom:10px}
+.revista-page .mag-access p{font-size:1.0625rem;line-height:1.3;margin-bottom:14px}
+/* Páginas interiores: el encabezado, las fotografías y el texto comparten una escala. */
+.revista-subpage{font-size:1.125rem;padding:22px clamp(18px,2vw,30px) 28px}
+.revista-subpage .back-link{min-height:38px;font-size:1rem;margin-bottom:16px}
+.revista-subpage .mag-subhead{padding:0 0 18px}
+.revista-subpage .mag-subhead h1,.revista-subpage .backstage-hero h1{font-size:clamp(2.2rem,6vw,4.2rem);margin:8px 0 16px}
+.revista-subpage .mag-subhead .mag-cutout{font-size:1.2rem;padding:7px 12px;max-width:100%;line-height:1.2}
+.revista-subpage .mag-subhead-eye{width:155px;right:8px;top:8px}
+.revista-subpage .interview-feature{grid-template-columns:minmax(190px,260px) minmax(0,1fr);gap:24px;min-height:0;padding:16px;margin:8px 5px 26px;border-width:5px}
+.revista-subpage .interview-feature-photo{min-height:0;height:280px}
+.revista-subpage .interview-feature-photo img{display:block;max-height:none}
+.revista-subpage .interview-feature-photo .mag-paper-tag{font-size:.9375rem;bottom:10px;left:10px;padding:5px 8px;max-width:calc(100% - 20px)}
+.revista-subpage .interview-feature-copy{padding:8px 8px 8px 0}
+.revista-subpage .interview-feature-copy>.mag-paper-tag{font-size:1rem;margin-bottom:14px}
+.revista-subpage .interview-feature-copy>span:not(.mag-paper-tag){font-size:1.25rem}
+.revista-subpage .interview-feature-copy h2{font-size:clamp(2rem,3.7vw,3.4rem);margin:5px 0 14px}
+.revista-subpage .interview-feature-copy>p{font-size:1.25rem;line-height:1.3;max-width:35ch;margin-bottom:16px}
+.revista-subpage .interview-feature-copy .mag-access-note{font-size:1rem;margin:13px 0 0;line-height:1.3}
+.revista-subpage .interview-feature-star{width:66px;left:-22px}
+.revista-subpage .interviews-list>.mag-cutout{font-size:1.7rem;margin:0 0 20px}
+.revista-subpage .interviews-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:18px}
+.revista-subpage .interview-card-pending{cursor:default;transform:none;text-align:left}
+.revista-subpage .interview-card-pending>img{object-fit:contain;padding:28px;background:var(--rose)}
+.revista-subpage .interview-card-pending .interview-card-action{background:var(--cream)}
+.revista-subpage .interview-card>img{height:185px}
+.revista-subpage .interview-card>span:not(.interview-card-action){padding:12px}
+.revista-subpage .interview-card strong{font-size:1.4rem;margin-bottom:7px}
+.revista-subpage .interview-card small{font-size:1.0625rem;line-height:1.3}
+.revista-subpage .interview-card-action{font-size:1rem;padding:9px 12px}
+.revista-subpage .interview-detail{padding:20px;margin-top:28px}
+.revista-subpage .interview-detail h2{font-size:2.2rem}
+.revista-subpage .interview-detail-head p{font-size:1.2rem}
+.revista-subpage .interview-pages{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+.revista-subpage .interview-pages button{max-width:310px;width:100%;justify-self:center}
+.revista-subpage .backstage-hero{min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:24px;padding:0 0 24px}
+.revista-subpage .backstage-hero .mag-cutout{font-size:1.25rem;margin-bottom:14px;padding:7px 12px}
+.revista-subpage .backstage-hero>div>p:not(.mag-cutout){font-size:1.125rem;line-height:1.4;margin-bottom:16px;max-width:38ch}
+.revista-subpage .backstage-hero-photos{height:250px;padding-inline:16px}
+.revista-subpage .backstage-hero-photos>img:first-child,.revista-subpage .backstage-hero-photos>img:nth-child(2){border-width:6px}
+.revista-subpage .backstage-eye{width:85px}
+.revista-subpage .mag-section-heading{gap:20px;margin:8px 0 22px;align-items:center}
+.revista-subpage .mag-section-heading h2{font-size:clamp(1.6rem,2.8vw,2.3rem);line-height:1.1}
+.revista-subpage .mag-section-heading p{font-size:1.125rem;line-height:1.4}
+.revista-subpage .backstage-gallery{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.revista-subpage .backstage-gate{min-height:210px}
+.revista-subpage .mag-access{padding:16px}
+.revista-subpage .mag-lock{padding:7px;margin-bottom:9px}
+.revista-subpage .mag-access h3{font-size:1.7rem;margin-bottom:10px}
+.revista-subpage .mag-access p{font-size:1.125rem;line-height:1.35;max-width:40ch;margin-bottom:14px}
+.revista-subpage .creative-process{margin-top:32px;padding-block:20px;scroll-margin-top:20px}
+.revista-subpage .process-grid{gap:18px}
+.revista-subpage .process-grid img{aspect-ratio:1.65}
+.revista-subpage .process-grid h3{font-size:1.5rem;margin:12px 9px 9px}
+.revista-subpage .process-grid p{font-size:1.125rem;line-height:1.35;margin-inline:9px}
+.revista-subpage .precious-objects{padding:22px 20px 28px;margin-top:24px;border-width:5px;scroll-margin-top:20px}
+.revista-subpage .objects-board{grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 18px;padding:12px 6px 16px}
+.revista-subpage .object-polaroid{padding:6px 6px 20px}
+.revista-subpage .objects-preview{min-height:240px;gap:18px;padding:16px}
+.revista-subpage .mag-crosslink{margin-top:30px;padding-top:20px;gap:18px}
+.revista-subpage .mag-crosslink p{font-size:1.3rem}
+.mag-photo-dialog .mag-lightbox-photo{max-height:calc(100svh - 180px);max-width:100%;width:auto;height:auto;object-fit:contain}
+.mag-photo-dialog .dialog-body{padding:12px}
+.mag-photo-dialog .mag-lightbox-navigation{padding-top:12px;gap:14px}
+@media(min-width:1600px){
+ .revista-subpage .backstage-gallery,.revista-subpage .objects-board{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+@media(max-width:1100px){
+ .revista-page .mag-feature{grid-template-columns:110px minmax(0,1fr);padding:17px;gap:16px}
+ .revista-page .mag-feature h2{font-size:1.65rem}
+ .revista-subpage .backstage-gallery,.revista-subpage .objects-board{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:1000px){
+ .revista-page .magazine-stage{grid-template-columns:minmax(0,1fr) minmax(220px,.75fr);grid-template-areas:'heading cover' 'intro cover';gap:20px 28px;padding:28px 24px 36px}
+ .revista-page .mag-title-side{grid-area:heading}
+ .revista-page .mag-title-lockup{padding-top:12px}
+ .revista-page .mag-title-side h1{font-size:clamp(3rem,6.7vw,4.4rem);line-height:1;margin:12px 0 20px}
+ .revista-page .mag-title-side h1 br{display:none}
+ .revista-page .mag-title-side h1 span{padding-left:0;margin-right:.16em}
+ .revista-page .mag-title-side>.mag-cutout{font-size:1.125rem;max-width:none}
+ .revista-page .mag-title-side>.mag-cutout br{display:none}
+ .revista-page .mag-side-portrait{display:none}
+ .revista-page .mag-title-star{width:56px;right:-12px;top:-18px}
+ .revista-page .mag-cover-area{grid-area:cover;align-self:center}
+ .revista-page .mag-cover-stack{width:230px;max-width:100%}
+ .revista-page .mag-intro-side{grid-area:intro;display:grid;grid-template-columns:minmax(0,1fr) 135px;gap:10px 12px;padding:0 0 4px}
+ .revista-page .mag-intro-side h2{font-size:1.8rem;margin:0 0 10px;padding:6px 9px}
+ .revista-page .mag-intro-side h2 br{display:none}
+ .revista-page .magazine-eye{position:static;grid-column:2;grid-row:1/3;width:135px;opacity:1;margin:0;z-index:auto}
+ .revista-page .mag-intro-ornament{grid-column:2;grid-row:1/3;width:135px;height:132px;margin:0;align-self:center}
+ .mag-ornament-stamp{width:76px;height:92px;left:0;top:24px;padding:9px}
+ .mag-ornament-bow{width:79px;height:53px;right:-3px;top:8px}
+ .revista-page .mag-intro-ornament .mag-ornament-tape{width:72px;right:0;top:0}
+ .mag-ornament-sparkles{width:33px;height:33px;right:0;bottom:0}
+ .revista-page .mag-intro-side h2{grid-column:1;grid-row:1}
+ .revista-page .mag-intro-side>p{grid-column:1;grid-row:2}
+ .revista-page .mag-intro-side p{max-width:40ch;font-size:1.25rem}
+ .revista-page .mag-intro-side .checker-tape{width:85px;bottom:-15px}
+ .revista-page .mag-intro-star{width:28px;right:5px;bottom:0}
+ .revista-page .magazine-stage.is-reading{display:block;grid-template-areas:none;padding:16px}
+}
+@media(max-width:1280px){
+ .mag-join-inner{padding:32px 40px;gap:30px}
+ .mag-join-ornaments{position:relative;display:flex;align-items:center;justify-content:space-around;gap:20px;padding:0 28px 26px}
+ .mag-join-eye,.mag-join-sparkles,.mag-join-star,.mag-join-star-small,.mag-join-heart,.mag-join-tape{position:static;flex-shrink:0}
+ .mag-join-sparkles{width:52px;height:52px}
+ .mag-join-eye{width:95px}.mag-join-star{width:39px}.mag-join-star-small{width:25px}
+ .mag-join-tape{width:105px}
+}
+@media(max-width:900px){
+ .revista-page .mag-archive{grid-template-columns:minmax(0,1fr);gap:24px}
+ .mag-archive-current-group{grid-template-columns:minmax(0,max-content) var(--archive-cover-width);column-gap:26px;max-width:100%}
+ .revista-page .mag-preview{grid-template-columns:minmax(0,1fr)}
+ .revista-page .mag-preview-track{padding:14px 18px 12px;gap:10px}
+ .revista-page .mag-preview-foot{flex-direction:row;justify-content:space-between;align-items:center;padding:0 18px 16px}
+ .revista-page .mag-preview-foot p{max-width:32ch}
+ .revista-page .mag-features{grid-template-columns:1fr 1fr;gap:14px}
+ .revista-page .mag-feature{display:grid;grid-template-columns:95px minmax(0,1fr);padding:17px;gap:15px}
+ .revista-page .mag-feature>div{width:100%;grid-column:2}
+ .revista-page .mag-feature p{max-width:100%}
+ .revista-page .mag-feature img{position:relative;right:auto;bottom:auto;width:95px;height:125px;opacity:1;z-index:0}
+ .revista-page .mag-feature-star{width:35px}
+ .revista-subpage .interview-card>img{height:160px}
+ .revista-subpage .interviews-grid{gap:14px}
+ .revista-subpage .interview-card strong{font-size:1.2rem}
+}
+@media(max-width:700px){
+ .mag-section-nav{gap:7px;padding:12px 18px 4px}
+ .mag-section-nav>span{display:none}
+ .mag-section-nav>a,.mag-section-nav>button{padding:7px 13px}
+ .revista-page .magazine-content{padding-inline:16px}
+ .revista-page .mag-title-star{width:60px;left:auto;right:-3px}
+ .revista-page .mag-archive{grid-template-columns:minmax(0,1fr);justify-content:normal;gap:22px}
+ .revista-page .archive-next{grid-column:1/-1;padding:16px}
+ .revista-page .mag-join{padding:0}
+ .mag-join-inner{grid-template-columns:minmax(0,1fr);padding:30px 24px 24px;gap:22px}
+ .revista-page .mag-join h2{margin:0}
+ .revista-page .mag-join p{font-size:1.1875rem}
+ .revista-page .magazine-stage.is-reading{padding:14px 8px}
+ .revista-page .reader-viewport{padding:10px}
+ body:has(.reader-shell:not([hidden])) .playlist-trigger,body:has(.reader-shell:not([hidden])) .test-mode{bottom:210px}
+ .revista-page .mag-brand-list{grid-template-columns:repeat(3,minmax(0,1fr));padding:16px;gap:12px}
+ .mag-credit-team{padding:0 16px 16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .revista-subpage .interview-feature{grid-template-columns:minmax(150px,.75fr) minmax(0,1fr);gap:17px;padding:12px}
+ .revista-subpage .interview-feature-photo{height:260px}
+ .revista-subpage .interview-feature-copy{padding:7px 0}
+ .revista-subpage .interview-feature-copy h2{font-size:2rem}
+ .revista-subpage .interviews-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+ .revista-subpage .interview-card>img{height:180px}
+ .revista-subpage .interview-card strong{font-size:1.4rem}
+ .revista-subpage .backstage-hero-photos{height:210px}
+ .revista-subpage .backstage-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ .revista-subpage .objects-board{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 16px}
+ .revista-subpage .mag-section-heading{display:block;margin-bottom:20px}
+ .revista-subpage .mag-section-heading p{margin-top:10px}
+ .revista-subpage .mag-crosslink{flex-wrap:wrap}
+}
+@media(min-width:601px) and (max-width:800px){
+ .revista-page .mag-features{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .revista-page .magazine-stage{grid-template-columns:minmax(0,1fr) minmax(140px,.9fr);grid-template-areas:'heading cover' 'intro intro';gap:24px 18px;padding:24px 18px 30px}
+ .revista-page .mag-title-side h1{font-size:clamp(2rem,9.5vw,2.65rem);line-height:.87;transform:rotate(-5deg);margin:11px 0 16px}
+ .revista-page .mag-title-lockup{padding-top:0}
+ .revista-page .mag-title-side h1 br{display:initial}
+ .revista-page .mag-title-side h1 span{margin-right:0}
+ .revista-page .mag-title-side>.mag-cutout{font-size:1.0625rem;padding:6px 8px;line-height:1.2}
+ .revista-page .mag-edition{font-size:1rem}
+ .revista-page .mag-cover-area{width:100%;justify-self:center}
+ .revista-page .mag-cover-stack{width:clamp(138px,37vw,190px);max-width:100%;margin-bottom:16px}
+ .revista-page .magazine-stage .mag-read-button{min-width:0;width:100%;max-width:160px;min-height:42px;padding:8px;font-family:var(--body);font-style:normal;font-size:1rem;font-weight:700}
+ .revista-page .mag-cover-star{width:38px;right:-7px}
+ .revista-page .mag-title-star{width:clamp(40px,9vw,56px);top:-11px;right:-2px}
+ .revista-page .mag-intro-side{grid-template-columns:minmax(0,1fr) 110px}
+ .revista-page .mag-intro-side h2{font-size:1.6rem;margin:0}
+ .revista-page .mag-intro-side p{font-size:1.125rem;max-width:none}
+ .revista-page .magazine-eye{width:110px}
+ .revista-page .mag-intro-ornament{width:110px;height:125px}
+ .revista-page .mag-preview-track{grid-template-columns:repeat(3,minmax(0,96px));gap:12px;padding:15px}
+ .revista-page .mag-preview-foot{flex-wrap:wrap;gap:11px;padding:0 15px 16px}
+ .revista-page .mag-preview-foot p{max-width:none}
+ .revista-page .mag-features{grid-template-columns:1fr;gap:14px}
+ .revista-page .mag-feature{display:grid;grid-template-columns:90px minmax(0,1fr);padding:16px;gap:14px}
+ .revista-page .mag-feature img{position:relative;right:auto;bottom:auto;width:90px;height:120px;opacity:1;z-index:0}
+ .revista-page .mag-feature-backstage img{height:95px}
+ .revista-page .mag-feature h2{font-size:1.6rem;padding:5px 8px}
+ .revista-page .mag-feature p{font-size:1.0625rem}
+ .revista-page .mag-feature .pill-button{padding-inline:12px}
+ .mag-archive-current-group{--archive-cover-width:156px;grid-template-columns:minmax(0,1fr) var(--archive-cover-width);column-gap:20px}
+ .revista-page .mag-archive h2{font-size:1.6rem}
+ .mag-join-ornaments{gap:12px;flex-wrap:wrap;padding-inline:20px}
+ .revista-page .magazine-stage.is-reading{display:block;grid-template-areas:none;padding:12px 7px}
+ .revista-page .reader-top strong{font-size:1rem}
+ .revista-page .reader-shell .pill-button{padding-inline:9px}
+ .revista-subpage{padding:20px 18px 26px}
+ .revista-subpage .mag-subhead h1,.revista-subpage .backstage-hero h1{font-size:clamp(2rem,8.8vw,3rem)}
+ .revista-subpage .mag-subhead .mag-cutout{font-size:1.125rem}
+ .revista-subpage .mag-subhead-eye{width:95px;right:0;opacity:.4}
+ .revista-subpage .interview-feature{grid-template-columns:minmax(100px,.7fr) minmax(0,1fr);gap:12px;padding:10px;margin-inline:0}
+ .revista-subpage .interview-feature-photo{height:220px;align-self:center}
+ .revista-subpage .interview-feature-photo .mag-paper-tag{font-size:.8125rem;padding:4px 6px;bottom:6px;left:6px;max-width:calc(100% - 12px)}
+ .revista-subpage .interview-feature-copy h2{font-size:clamp(1.45rem,6.6vw,2rem)}
+ .revista-subpage .interview-feature-copy>span:not(.mag-paper-tag){font-size:1.0625rem}
+ .revista-subpage .interview-feature-copy>p{font-size:1.125rem}
+ .revista-subpage .interview-feature-copy>.mag-paper-tag{font-size:.9375rem;margin-bottom:10px;padding:5px 8px}
+ .revista-subpage .interview-feature-copy .mag-access-note{font-size:.9375rem}
+ .revista-subpage .interview-feature-star{width:44px;left:-17px;top:10px}
+ .revista-subpage .interview-card>img{height:165px}
+ .revista-subpage .interview-card>span:not(.interview-card-action){padding:10px}
+ .revista-subpage .interview-card strong{font-size:1.25rem}
+ .revista-subpage .interview-card small{font-size:1rem}
+ .revista-subpage .backstage-hero{grid-template-columns:minmax(0,1fr);gap:16px}
+ .revista-subpage .backstage-hero-photos{height:180px;max-width:340px;width:100%;margin:0 auto;padding-inline:24px}
+ .revista-subpage .backstage-hero-photos>img:first-child{width:58%}
+ .revista-subpage .backstage-hero-photos>img:nth-child(2){width:44%}
+ .revista-subpage .backstage-gallery,.revista-subpage .objects-board{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .revista-subpage .backstage-gate{min-height:0}
+ .revista-subpage .process-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+ .revista-subpage .process-grid article{display:grid;grid-template-columns:minmax(95px,.7fr) minmax(0,1fr);column-gap:14px;align-items:center;padding:9px;transform:none}
+ .revista-subpage .process-grid img{grid-row:1/3;height:100%;aspect-ratio:auto;min-height:130px}
+ .revista-subpage .process-grid h3{margin:5px 0 8px}
+ .revista-subpage .process-grid p{margin:0;align-self:start}
+ .revista-subpage .precious-objects{padding:20px 12px 26px;margin-inline:0}
+ .revista-subpage .objects-board{gap:22px 14px;padding-inline:5px}
+ .revista-subpage .objects-preview{grid-template-columns:minmax(0,1fr);gap:12px;padding:12px}
+ .revista-subpage .objects-preview-photos{max-width:270px;justify-self:center}
+ .mag-photo-dialog .mag-lightbox-photo{max-height:calc(100svh - 200px)}
+}
+@media(max-width:380px){
+ .revista-page .mag-feature h2{font-size:1.3rem}
+ .mag-archive-current-group{--archive-cover-width:135px;grid-template-columns:minmax(0,1fr) var(--archive-cover-width);column-gap:16px}
+ .revista-page .mag-archive h2{font-size:1.4rem}
+ .revista-page .archive-current strong{font-size:1rem}
+ .revista-page .mag-brand-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .revista-page .mag-brand-list a{font-size:1rem;padding:8px 7px}
+}
